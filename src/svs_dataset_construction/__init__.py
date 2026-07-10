@@ -1,10 +1,10 @@
-# Public API của package svs_dataset_contruction
+# Public API của package svs_dataset_construction
 #
 # Import nhanh:
-#   from svs_dataset_contruction import SVSPipeline
-#   from svs_dataset_contruction import Transcriber, ForcedAligner, Segmenter
-#   from svs_dataset_contruction import WordTimestamp, SegmentInfo
-#   from svs_dataset_contruction import TranscriberConfig, AlignerConfig, SegmenterConfig
+#   from svs_dataset_construction import SVSPipeline
+#   from svs_dataset_construction import Transcriber, ForcedAligner, Segmenter
+#   from svs_dataset_construction import WordTimestamp, SegmentInfo
+#   from svs_dataset_construction import TranscriberConfig, AlignerConfig, SegmenterConfig
 
 from .pipeline import SVSPipeline
 from .utils.transcriber import Transcriber
@@ -40,4 +40,4 @@ __all__ = [
 
 # VocalSeparator có dependency nặng (onnxruntime, audio-separator).
 # Không auto-import để tránh lỗi khi chưa cài đủ dependencies.
-# Dùng: from svs_dataset_contruction.utils.separator import VocalSeparator
+# Dùng: from svs_dataset_construction.utils.separator import VocalSeparator

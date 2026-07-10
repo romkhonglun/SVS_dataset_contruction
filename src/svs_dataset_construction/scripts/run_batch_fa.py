@@ -5,16 +5,16 @@ Mỗi worker process tạo ForcedAligner instance riêng —
 an toàn với multiprocessing (không dùng global state).
 
 Usage:
-    pixi run python src/svs_dataset_contruction/run_batch_fa.py --workers 4
-    pixi run python src/svs_dataset_contruction/run_batch_fa.py --dataset_dir my_dataset --workers 2
+    pixi run python src/svs_dataset_construction/run_batch_fa.py --workers 4
+    pixi run python src/svs_dataset_construction/run_batch_fa.py --dataset_dir my_dataset --workers 2
 """
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
-from svs_dataset_contruction.aligners.mfa import ForcedAligner
-from svs_dataset_contruction.config import AlignerConfig
+from svs_dataset_construction.aligners.mfa import ForcedAligner
+from svs_dataset_construction.config import AlignerConfig
 
 
 def _worker(args: tuple[Path, Path, Path]) -> tuple[str, bool, str | None]:

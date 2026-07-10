@@ -4,13 +4,13 @@ import json
 import numpy as np
 import matplotlib.pyplot as plt
 import librosa
-from svs_dataset_contruction.rmvpe_extractor import RMVPEExtractor
+from svs_dataset_construction.rmvpe_extractor import RMVPEExtractor
 
 def visualize_comparison(audio_path):
     audio_path = pathlib.Path(audio_path)
     
     # 1. Initialize Extractors
-    from svs_dataset_contruction.note_extractor import NoteExtractor
+    from svs_dataset_construction.note_extractor import NoteExtractor
     
     methods = ["game", "rmvpe"]
     results = {}

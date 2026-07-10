@@ -2,8 +2,8 @@ import argparse
 from pathlib import Path
 import subprocess
 import sys
-from svs_dataset_contruction.config import DatasetPaths
-from svs_dataset_contruction.aligners.midi_phoneme import MidiPhonemeAligner
+from svs_dataset_construction.config import DatasetPaths
+from svs_dataset_construction.aligners.midi_phoneme import MidiPhonemeAligner
 
 def run_command(cmd):
     print(f"Running: {' '.join(cmd)}")
@@ -32,7 +32,7 @@ def main():
         # 1. Trích xuất MIDI (Batch)
         # Gọi trực tiếp module để đảm bảo context đúng
         cmd = [
-            "pixi", "run", "python", "-m", "svs_dataset_contruction.scripts.extract_midi_batch",
+            "pixi", "run", "python", "-m", "svs_dataset_construction.scripts.extract_midi_batch",
             "--method", method,
             "--workers", str(args.workers)
         ]

@@ -3,8 +3,8 @@ import pathlib
 import numpy as np
 import matplotlib.pyplot as plt
 import librosa
-from svs_dataset_contruction.extractors.rmvpe import RMVPEExtractor
-from svs_dataset_contruction.extractors.note_extractor import NoteExtractor
+from svs_dataset_construction.extractors.rmvpe import RMVPEExtractor
+from svs_dataset_construction.extractors.note_extractor import NoteExtractor
 
 def compare_pitch(audio_path, output_path=None):
     audio_path = pathlib.Path(audio_path)

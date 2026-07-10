@@ -6,7 +6,7 @@ from tqdm import tqdm
 import textgrid
 import librosa
 
-from svs_dataset_contruction.config import DatasetPaths
+from svs_dataset_construction.config import DatasetPaths
 
 def calculate_overlap(start1: float, end1: float, start2: float, end2: float) -> float:
     return max(0.0, min(end1, end2) - max(start1, start2))

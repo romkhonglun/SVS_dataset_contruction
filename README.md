@@ -1,4 +1,4 @@
-# SVS_dataset_contruction
+# SVS_dataset_construction
 
 Pipeline xây dựng dataset cho **Singing Voice Synthesis (SVS)** — hỗ trợ các model như DiffSinger, TCSinger, và SoulX-Singer.
 Project được thiết kế tối ưu cho **tiếng Việt**, từ tách vocal, transcribe lời, forced alignment đến đồng bộ hóa MIDI.
@@ -57,7 +57,7 @@ pixi run svs-batch-aligned --methods rmvpe,game --workers 4
 Để kiểm tra xem Pitch trích xuất có khớp với audio hay không:
 
 ```bash
-pixi run python -m svs_dataset_contruction.scripts.compare_pitch_rmvpe path/to/audio.wav
+pixi run python -m svs_dataset_construction.scripts.compare_pitch_rmvpe path/to/audio.wav
 ```
 
 ### 3. Chạy Pipeline từng bước (`svs-pipeline`)
@@ -95,7 +95,7 @@ dataset/
 ## Cấu trúc Project (Refactored)
 
 ```text
-src/svs_dataset_contruction/
+src/svs_dataset_construction/
 ├── extractors/      # Logic trích xuất Pitch (RMVPE, GAME, BasicPitch, Rosvot)
 ├── aligners/        # Logic đồng bộ hóa (MFA, MIDI-Phoneme)
 ├── utils/           # Tiện ích (Transcriber, Segmenter, Separator, Visualization)

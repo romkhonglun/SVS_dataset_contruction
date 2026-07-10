@@ -4,14 +4,14 @@ Batch pipeline: Transcribe + Forced Alignment + Segment cho toàn bộ dataset.
 Thin wrapper — toàn bộ logic nằm trong SVSPipeline.run_batch().
 
 Usage:
-    pixi run python src/svs_dataset_contruction/run_full_pipeline.py
-    pixi run python src/svs_dataset_contruction/run_full_pipeline.py --dataset_dir my_dataset
+    pixi run python src/svs_dataset_construction/run_full_pipeline.py
+    pixi run python src/svs_dataset_construction/run_full_pipeline.py --dataset_dir my_dataset
 """
 
 import argparse
 from pathlib import Path
 
-from svs_dataset_contruction.pipeline import SVSPipeline
+from svs_dataset_construction.pipeline import SVSPipeline
 
 
 def main(dataset_dir: Path = Path("dataset")) -> None:

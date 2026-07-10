@@ -1,6 +1,6 @@
 import shutil
 from pathlib import Path
-from svs_dataset_contruction.config import DatasetPaths
+from svs_dataset_construction.config import DatasetPaths
 
 def migrate():
     paths = DatasetPaths()
