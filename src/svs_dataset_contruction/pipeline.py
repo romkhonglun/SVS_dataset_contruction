@@ -255,7 +255,7 @@ class SVSPipeline:
             
             # Khởi chạy đồng bộ MIDI và Phoneme cho DiffSinger
             print("\nĐang đồng bộ Phonemes & MIDI cho DiffSinger format...")
-            from .midi_phoneme_aligner import MidiPhonemeAligner
+            from .aligners.midi_phoneme import MidiPhonemeAligner
             aligner = MidiPhonemeAligner(self.paths)
             aligner.process_dataset()
         else:

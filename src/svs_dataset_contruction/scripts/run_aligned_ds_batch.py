@@ -32,7 +32,7 @@ def main():
         # 1. Trích xuất MIDI (Batch)
         # Gọi trực tiếp module để đảm bảo context đúng
         cmd = [
-            "pixi", "run", "python", "-m", "svs_dataset_contruction.extract_midi_batch",
+            "pixi", "run", "python", "-m", "svs_dataset_contruction.scripts.extract_midi_batch",
             "--method", method,
             "--workers", str(args.workers)
         ]

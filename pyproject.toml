@@ -39,7 +39,7 @@ scripts = ["activation.sh"]
 python = ">=3.11,<3.13"
 pyrefly = ">=1.0.0,<2"
 textgrid = ">=1.5,<2"
-transformers = ">=5.9.0,<6"
+transformers = ">=4.40,<5"
 montreal-forced-aligner = ">=3"
 librosa = ">=0.11.0,<0.12"
 libstdcxx-ng = ">=13"
